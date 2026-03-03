@@ -1,0 +1,41 @@
+.user-profile
+{
+    position : absolute;
+    top: 10px;
+    right: 10px;
+    width: w-8;
+    height: h-auto;
+    border: 1px solid green;
+}
+.nalla-position {
+    top: 5%;
+    right: 0%;
+    position: absolute;
+}
+.user-name-prop {
+    top: 0%;
+    background: #130f0f;
+    color: aliceblue;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    
+}
+.user-name-prop:hover .user-name-prop-text {
+    visibility: visible;
+    color: chocolate;
+    opacity: 1;
+}
+.user-name-prop-text {
+    visibility: hidden;
+    opacity: 0;
+    background-color: black;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 4px;
+    position: absolute;
+    transform: translate(-50%);
+    white-space: nowrap;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}

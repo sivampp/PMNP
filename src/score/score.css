@@ -1,0 +1,44 @@
+.score-line {
+align-items: center;
+  display: flex;
+    gap: 12px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+.runs {
+    background-color: rgb(237, 16, 182);
+    color: white;
+    font-size: 16px;
+}
+.over {
+    color: black;
+}
+.score-board {
+    background-image: url('../../image/tilak.jpg');
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100%;
+    position: relative;
+
+}
+.score-section {
+    position: absolute;
+    width: 100%;
+    bottom: 10%;
+}
+.ball-circle {
+    align-items: center;
+    justify-content: center;
+    border-color: white;
+    border-radius: 50%;
+    display: flex;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 auto;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    
+}

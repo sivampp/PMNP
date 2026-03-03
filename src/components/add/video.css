@@ -1,0 +1,10 @@
+.video-position {
+position: absolute;
+bottom: 10px;
+right: 10px;
+width: 25%;
+height: 35%;
+/* width: 200px;
+height: 112px; */
+border: 1px solid lch(91.44% 94.73 110.97);
+}

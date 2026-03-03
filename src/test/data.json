@@ -1,0 +1,29 @@
+class org.springframework.security.web.header.HeaderWriterFilter$HeaderWriterRequest
+org.springframework.security.web.header.HeaderWriterFilter$HeaderWriterRequest@134552f5
+JwtFillter.doFilterInternal() 
+authHeadernull
+
+class org.springframework.security.web.header.HeaderWriterFilter$HeaderWriterRequest
+org.springframework.security.web.header.HeaderWriterFilter$HeaderWriterRequest@59072086
+JwtFillter.doFilterInternal() 
+authHeaderBearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJyYWphIiwiaWF0IjoxNzU4MjI5NTUzLCJleHAiOjE3NTgyMzMxNTN9.govGm-HQF43hCv9VFvrc6OepvtlWQwT0wwP9vQgxE-cCZ_Fi0WsnDtX1zNbUDQv2FVc9C3eoRCDaKRG5hxUyXA
+
+
+(node:48832) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:48832) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+
+
+
+
+@ExceptionHandler(Exception.class)
+[2m2025-09-21T10:56:43.999-04:00[0;39m [33m WARN[0;39m [35m77408[0;39m [2m--- [employee] [nio-8082-exec-1] [0;39m[36m.m.m.a.ExceptionHandlerExceptionResolver[0;39m [2m:[0;39m Resolved [org.springframework.orm.jpa.JpaSystemException: Cannot instantiate query result type 'com.emp.model.UserDto' due to: Result class must have a single constructor with exactly 4 parameters 'com.emp.model.UserDto']
+
+
+login:1 Access to fetch at 'http://parama.com:8082/emp/employees' from origin 'http://parama.com:3030' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
+profile.js:15 
+ POST http://parama.com:8082/emp/employees net::ERR_FAILED
+profile.js:29 Error TypeError: Failed to fetch
+    at getUserDetails (profile.js:15:1)
+
